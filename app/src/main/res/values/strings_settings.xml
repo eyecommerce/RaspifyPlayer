@@ -1,0 +1,107 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Settings and server editor (ui/settings). Every name is prefixed "settings_". -->
+<resources>
+    <!-- Common -->
+    <string name="settings_title">Impostazioni</string>
+    <string name="settings_back">Indietro</string>
+    <string name="settings_cancel">Annulla</string>
+    <string name="settings_error_save">Impossibile salvare l\'impostazione. Riprova.</string>
+
+    <!-- Sources -->
+    <string name="settings_section_sources">Sorgenti</string>
+    <string name="settings_sources_footer">La sorgente attiva è la libreria che sfogli sul telefono e in Android Auto.</string>
+    <string name="settings_local_granted">Musica salvata sul telefono</string>
+    <string name="settings_local_missing">Accesso alla musica non consentito</string>
+    <string name="settings_local_denied">Accesso negato: consentilo dalle impostazioni di sistema</string>
+    <string name="settings_local_grant">Concedi</string>
+    <string name="settings_source_use">Usa %1$s come sorgente attiva</string>
+    <string name="settings_server_edit_action">Modifica</string>
+    <string name="settings_add_server">Aggiungi server</string>
+    <string name="settings_add_server_summary">Navidrome, Gonic, Airsonic o un altro server compatibile Subsonic</string>
+
+    <!-- Appearance -->
+    <string name="settings_section_appearance">Aspetto</string>
+    <string name="settings_theme">Tema</string>
+    <string name="settings_theme_dark">Scuro</string>
+    <string name="settings_theme_light">Chiaro</string>
+    <string name="settings_theme_system">Sistema</string>
+    <string name="settings_dynamic_color">Colori dinamici (Material You)</string>
+    <string name="settings_dynamic_color_summary">Usa i colori dello sfondo del telefono al posto del lampone di Raspify</string>
+    <string name="settings_artwork_colors">Colori dalla copertina</string>
+    <string name="settings_artwork_colors_summary">Colora la riproduzione in corso e le pagine di album e artisti con i colori della copertina</string>
+
+    <!-- Playback -->
+    <string name="settings_section_playback">Riproduzione</string>
+    <string name="settings_quality_wifi">Qualità streaming Wi-Fi</string>
+    <string name="settings_quality_mobile">Qualità streaming rete mobile</string>
+    <string name="settings_quality_footer">La qualità vale solo per l\'ascolto dai server. MP3 richiede che il server converta i brani (transcodifica).</string>
+    <string name="settings_quality_dialog_message">MP3 richiede che il server supporti la transcodifica e l\'abbia attivata (per esempio Navidrome con ffmpeg). Se non è così, scegli «Originale».</string>
+    <string name="settings_quality_original">Originale</string>
+    <string name="settings_quality_original_summary">Il file così com\'è, senza conversione</string>
+    <string name="settings_quality_format_bitrate">%1$s %2$d kbps</string>
+    <string name="settings_quality_max_bitrate">Max %1$d kbps</string>
+    <string name="settings_scrobbling">Scrobbling</string>
+    <string name="settings_scrobbling_summary">Comunica al server i brani ascoltati: aggiorna «Ascoltati di recente», «Più ascoltati» e Last.fm, se collegato al server</string>
+
+    <!-- Android Auto -->
+    <string name="settings_section_android_auto">Android Auto</string>
+    <string name="settings_auto_title">Raspify in auto</string>
+    <string name="settings_auto_intro">Raspify non arriva dal Play Store: per vederla in auto, Android Auto deve accettare le app da origini sconosciute. Basta farlo una volta.</string>
+    <string name="settings_auto_step_1">Sul telefono apri le impostazioni di Android Auto.</string>
+    <string name="settings_auto_step_2">Tocca «Versione» 10 volte per sbloccare la modalità sviluppatore.</string>
+    <string name="settings_auto_step_3">Apri il menu ⋮ in alto a destra e scegli «Impostazioni sviluppatore».</string>
+    <string name="settings_auto_step_4">Attiva «Origini sconosciute».</string>
+    <string name="settings_auto_outro">Fatto: Raspify comparirà tra le app dell\'auto.</string>
+
+    <!-- About -->
+    <string name="settings_section_about">Informazioni</string>
+    <string name="settings_version">Versione</string>
+    <string name="settings_version_value">Raspify %1$s</string>
+    <string name="settings_credits">Crediti</string>
+    <string name="settings_credits_summary">Realizzato con Jetpack Compose, Media3, OkHttp e Coil. Grazie ai progetti open source che lo rendono possibile.</string>
+
+    <!-- Server editor -->
+    <string name="settings_server_new_title">Nuovo server</string>
+    <string name="settings_server_edit_title">Modifica server</string>
+    <string name="settings_server_intro">Collega un server compatibile Subsonic, come Navidrome, Gonic o Airsonic, sulla tua rete o su Internet.</string>
+    <string name="settings_server_name">Nome</string>
+    <string name="settings_server_name_placeholder">Navidrome casa</string>
+    <string name="settings_server_url">Indirizzo server</string>
+    <string name="settings_server_url_placeholder">http://192.168.1.10:4533</string>
+    <string name="settings_server_url_normalized">Verrà usato: %1$s</string>
+    <string name="settings_server_url_cleartext">Connessione non cifrata: su Internet le credenziali viaggiano in chiaro e possono essere intercettate. Usa https:// se il server lo supporta.</string>
+    <string name="settings_server_url_cleartext_legacy">Connessione non cifrata con autenticazione legacy: la password viaggia in chiaro su Internet e può essere intercettata. Usa https:// se il server lo supporta.</string>
+    <string name="settings_server_url_upgraded">Il server usa HTTPS: indirizzo aggiornato a https://</string>
+    <string name="settings_server_https_hint">Se il server non usa HTTPS, scrivi l\'indirizzo completo, con http:// all\'inizio.</string>
+    <string name="settings_server_username">Utente</string>
+    <string name="settings_server_password">Password</string>
+    <string name="settings_server_show_password">Mostra password</string>
+    <string name="settings_server_hide_password">Nascondi password</string>
+    <string name="settings_server_legacy_auth">Autenticazione legacy (password in chiaro)</string>
+    <string name="settings_server_legacy_auth_summary">Solo per server vecchi o con utenti LDAP che non accettano l\'accesso con token. La password viene inviata solo codificata, non cifrata: usala con HTTPS o in una rete fidata.</string>
+    <string name="settings_server_make_active">Usa come sorgente attiva</string>
+    <string name="settings_server_make_active_summary">Sfoglia questo server sul telefono e in Android Auto</string>
+    <string name="settings_server_make_active_first">È il tuo primo server: diventerà la sorgente attiva</string>
+    <string name="settings_server_make_active_current">Questo server è già la sorgente attiva</string>
+    <string name="settings_server_test">Prova connessione</string>
+    <string name="settings_server_testing">Verifica della connessione…</string>
+    <string name="settings_server_test_ok">Connessione riuscita</string>
+    <string name="settings_server_test_ok_summary">Il server risponde e accetta le credenziali.</string>
+    <string name="settings_server_test_failed">Connessione non riuscita</string>
+    <string name="settings_server_save">Salva</string>
+    <string name="settings_server_save_anyway">Salva comunque</string>
+    <string name="settings_server_unreachable_message">Vuoi salvare il server lo stesso? Potrai riprovare più tardi.</string>
+    <string name="settings_server_delete">Elimina server</string>
+    <string name="settings_server_delete_title">Eliminare «%1$s»?</string>
+    <string name="settings_server_delete_message">Il server verrà rimosso da Raspify. La musica sul server non viene toccata.</string>
+    <string name="settings_server_delete_confirm">Elimina</string>
+    <string name="settings_server_error_name">Inserisci un nome</string>
+    <string name="settings_server_error_url_required">Inserisci l\'indirizzo del server</string>
+    <string name="settings_server_error_url_invalid">Indirizzo non valido: per esempio http://192.168.1.10:4533</string>
+    <string name="settings_server_error_username">Inserisci il nome utente</string>
+    <string name="settings_server_error_password">Inserisci la password</string>
+    <string name="settings_server_error_save">Impossibile salvare il server. Riprova.</string>
+    <string name="settings_server_error_delete">Impossibile eliminare il server. Riprova.</string>
+    <string name="settings_server_not_found">Server non trovato</string>
+    <string name="settings_server_not_found_message">Potrebbe essere stato eliminato.</string>
+</resources>

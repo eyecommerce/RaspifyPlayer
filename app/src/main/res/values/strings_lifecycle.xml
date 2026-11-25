@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Closing the app: "Esci" and the close settings. Every name is prefixed "lifecycle_". -->
+<resources>
+    <string name="lifecycle_exit">Esci</string>
+    <string name="lifecycle_exit_summary">Mette in pausa la musica, salva la coda e chiude l\'app.</string>
+    <string name="lifecycle_section_title">Chiusura dell\'app</string>
+    <string name="lifecycle_section_footer">Così l\'app non resta attiva in background (niente notifica) quando hai finito. Alla prossima apertura, o in auto, la coda riprende da dove eri rimasto.</string>
+    <string name="lifecycle_close_on_car_disconnect">Chiudi quando Android Auto si disconnette</string>
+    <string name="lifecycle_close_on_car_disconnect_summary">Quando scolleghi l\'auto mette in pausa, salva la coda e chiude l\'app.</string>
+    <string name="lifecycle_close_on_task_removed">Chiudi quando rimuovi l\'app dalle recenti</string>
+    <string name="lifecycle_close_on_task_removed_summary">Senza Android Auto collegato ferma la musica e chiude l\'app, anche durante la riproduzione. In auto la musica continua sempre.</string>
+</resources>

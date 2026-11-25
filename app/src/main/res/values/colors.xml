@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Raspify brand: raspberry red on near-black. -->
+    <color name="raspify_primary">#FFE0245E</color>
+    <color name="raspify_background">#FF0D0E12</color>
+    <color name="ic_launcher_background">#FFE0245E</color>
+</resources>

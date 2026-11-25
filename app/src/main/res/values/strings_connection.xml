@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Messages produced by playback/PlayerConnection (UI-side player bridge). -->
+<resources>
+    <string name="connection_error_network">Connessione al server non riuscita</string>
+    <string name="connection_error_server">Il server ha rifiutato la richiesta</string>
+    <string name="connection_error_not_found">File non trovato</string>
+    <string name="connection_error_format">Formato audio non supportato</string>
+    <string name="connection_error_playback">Errore di riproduzione</string>
+    <string name="connection_error_star">Impossibile aggiornare i preferiti</string>
+</resources>

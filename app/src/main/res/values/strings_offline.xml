@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Offline library: the offline banner and the Android Auto "Scaricati" group.
+     Every name is prefixed "offline_". -->
+<resources>
+    <string name="offline_banner">Offline: solo brani scaricati</string>
+    <!-- Android Auto Home row opening the albums of the downloaded songs. -->
+    <string name="offline_downloads_title">Scaricati</string>
+    <string name="offline_downloads_subtitle">Album disponibili offline</string>
+</resources>

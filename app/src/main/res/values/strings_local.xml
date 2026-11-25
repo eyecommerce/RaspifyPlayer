@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- On-device library (MediaStore) source. -->
+    <string name="local_source_name">Questo dispositivo</string>
+    <string name="local_error_permission">Consenti a Raspify l\'accesso alla musica del dispositivo</string>
+    <string name="local_error_unavailable">La libreria musicale del dispositivo non è disponibile</string>
+    <string name="local_error_read">Impossibile leggere la musica del dispositivo</string>
+    <string name="local_error_album_not_found">Album non trovato</string>
+    <string name="local_error_artist_not_found">Artista non trovato</string>
+    <string name="local_error_playlist_not_found">Playlist non trovata</string>
+    <string name="local_error_song_not_found">Brano non trovato</string>
+    <string name="local_unknown_album">Album sconosciuto</string>
+    <string name="local_unknown_artist">Artista sconosciuto</string>
+    <string name="local_untitled">Senza titolo</string>
+</resources>

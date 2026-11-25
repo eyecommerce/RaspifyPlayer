@@ -1,0 +1,58 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- UI customization: appearance settings, Home sections, library view modes.
+     Every name is prefixed "custom_". -->
+<resources>
+    <!-- "Personalizza Home" -->
+    <string name="custom_home_title">Personalizza Home</string>
+    <string name="custom_home_summary">Scegli quali sezioni mostrare e in che ordine</string>
+    <string name="custom_home_intro">Trascina la maniglia per cambiare l\'ordine delle sezioni. Disattiva quelle che non ti servono: le sezioni che la sorgente attiva non offre restano comunque nascoste.</string>
+    <string name="custom_home_reset">Ripristina</string>
+    <string name="custom_home_reset_description">Ripristina ordine e sezioni predefinite</string>
+    <string name="custom_home_move_up">Sposta su</string>
+    <string name="custom_home_move_down">Sposta giù</string>
+    <string name="custom_home_loading">Caricamento delle sezioni…</string>
+
+    <!-- Home sections (names and short explanations) -->
+    <string name="custom_section_quick_actions">Azioni rapide</string>
+    <string name="custom_section_quick_actions_summary">«Casuale: tutta la libreria» e «Preferiti»</string>
+    <string name="custom_section_downloaded">Scaricati</string>
+    <string name="custom_section_downloaded_summary">Gli album scaricati, da ascoltare anche offline (solo server)</string>
+    <string name="custom_section_radio">Radio</string>
+    <string name="custom_section_radio_summary">Le stazioni del server e le tue radio</string>
+    <string name="custom_section_newest">Aggiunti di recente</string>
+    <string name="custom_section_newest_summary">Gli ultimi album arrivati in libreria</string>
+    <string name="custom_section_recent">Ascoltati di recente</string>
+    <string name="custom_section_recent_summary">Gli album che hai ascoltato da poco</string>
+    <string name="custom_section_frequent">Più ascoltati</string>
+    <string name="custom_section_frequent_summary">Gli album che ascolti più spesso</string>
+    <string name="custom_section_random">Da scoprire</string>
+    <string name="custom_section_random_summary">Una selezione casuale di album</string>
+    <string name="custom_section_starred">Album preferiti</string>
+    <string name="custom_section_starred_summary">Gli album che hai segnato con il cuore</string>
+    <string name="custom_section_playlists">Playlist</string>
+    <string name="custom_section_playlists_summary">Le playlist della sorgente attiva</string>
+
+    <!-- Settings → Aspetto -->
+    <string name="custom_accent">Colore principale</string>
+    <string name="custom_accent_dynamic_note">Con i colori dinamici attivi si usa la tavolozza di Material You</string>
+    <string name="custom_accent_raspberry">Lampone</string>
+    <string name="custom_accent_ocean">Oceano</string>
+    <string name="custom_accent_emerald">Smeraldo</string>
+    <string name="custom_accent_sunset">Tramonto</string>
+    <string name="custom_accent_violet">Viola</string>
+    <string name="custom_accent_amber">Ambra</string>
+    <string name="custom_accent_mono">Neutro</string>
+    <string name="custom_grid_size">Dimensione copertine</string>
+    <string name="custom_grid_size_summary">Nelle griglie di album e playlist</string>
+    <string name="custom_grid_small">Piccole</string>
+    <string name="custom_grid_medium">Medie</string>
+    <string name="custom_grid_large">Grandi</string>
+    <string name="custom_now_playing_style">Stile della riproduzione</string>
+    <string name="custom_style_blurred">Sfocato</string>
+    <string name="custom_style_gradient">Sfumato</string>
+    <string name="custom_style_minimal">Essenziale</string>
+    <string name="custom_start_tab">Scheda iniziale</string>
+    <string name="custom_auto_album_list">Album in elenco su Android Auto</string>
+    <string name="custom_auto_album_list_summary">In auto mostra gli album come lista invece che a griglia di copertine</string>
+    <string name="custom_start_tab_dialog_title">Apri l\'app su</string>
+</resources>

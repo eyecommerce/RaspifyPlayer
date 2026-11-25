@@ -1,0 +1,47 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Audio settings and equalizer screen. Every name is prefixed "audio_". -->
+<resources>
+    <string name="audio_equalizer_title">Equalizzatore</string>
+
+    <!-- Settings → Audio -->
+    <string name="audio_section_title">Audio</string>
+    <string name="audio_section_footer">ReplayGain usa i dati di volume forniti dal server (per esempio Navidrome): i brani di questo dispositivo non vengono corretti. Le impostazioni valgono anche in Android Auto.</string>
+    <string name="audio_replaygain_title">ReplayGain</string>
+    <string name="audio_replaygain_dialog_message">Uniforma il volume tra i brani usando i dati di loudness del server.</string>
+    <string name="audio_replaygain_off">Disattivato</string>
+    <string name="audio_replaygain_track">Traccia</string>
+    <string name="audio_replaygain_album">Album</string>
+    <string name="audio_replaygain_auto">Auto</string>
+    <string name="audio_replaygain_off_summary">Nessuna correzione del volume</string>
+    <string name="audio_replaygain_track_summary">Ogni brano allo stesso volume</string>
+    <string name="audio_replaygain_album_summary">Il volume dell\'album, rispettando le differenze tra i suoi brani</string>
+    <string name="audio_replaygain_auto_summary">Album quando ascolti un album, altrimenti traccia</string>
+    <string name="audio_preamp_title">Preamplificazione</string>
+    <string name="audio_preamp_summary">Guadagno aggiunto ai brani corretti con ReplayGain</string>
+    <string name="audio_fade_title">Dissolvenza tra brani</string>
+    <string name="audio_fade_off">Disattivata</string>
+    <string name="audio_fade_seconds">%1$d s</string>
+    <string name="audio_fade_summary">Abbassa il volume alla fine di un brano e lo rialza all\'inizio del successivo</string>
+    <string name="audio_fade_same_album">Non sfumare tra brani dello stesso album</string>
+    <string name="audio_fade_same_album_summary">Mantiene intatti gli album senza pause tra le tracce</string>
+    <string name="audio_equalizer_on">Attivo</string>
+    <string name="audio_equalizer_off">Disattivato</string>
+
+    <!-- Equalizer screen -->
+    <string name="audio_eq_enable">Attiva equalizzatore</string>
+    <string name="audio_eq_enable_summary">Si applica a tutta la riproduzione, anche in Android Auto</string>
+    <string name="audio_eq_presets">Preset</string>
+    <string name="audio_eq_custom">Personalizzato</string>
+    <string name="audio_eq_preset_fallback">Preset %1$d</string>
+    <string name="audio_eq_bands">Bande</string>
+    <string name="audio_eq_bands_footer">Spostando una banda il preset diventa \"Personalizzato\".</string>
+    <string name="audio_eq_band_description">Banda %1$s</string>
+    <string name="audio_eq_bass">Bassi</string>
+    <string name="audio_eq_bass_boost">Potenziamento bassi</string>
+    <string name="audio_eq_bass_percent">%1$d%%</string>
+    <string name="audio_eq_reset">Ripristina</string>
+    <string name="audio_eq_reset_done">Equalizzatore ripristinato</string>
+    <string name="audio_eq_unavailable_title">Equalizzatore non disponibile</string>
+    <string name="audio_eq_unavailable_message">Questo dispositivo non offre un equalizzatore, oppure un\'altra app (per esempio gli effetti audio di sistema) lo sta usando.</string>
+    <string name="audio_eq_retry">Riprova</string>
+</resources>

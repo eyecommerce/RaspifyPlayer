@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Audio engine: equalizer, ReplayGain and fades in the playback service.
+     Every name is prefixed "audioengine_". -->
+<resources>
+    <!-- Name of a system equalizer preset the device reports without a name (%1$d = its number, from 1). -->
+    <string name="audioengine_preset_fallback">Preset %1$d</string>
+</resources>

@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Detail pages: album, artist and playlist. Every name is prefixed "detail_". -->
+<resources>
+    <!-- Shared -->
+    <string name="detail_back">Indietro</string>
+    <string name="detail_star_error">Impossibile aggiornare i preferiti. Riprova.</string>
+
+    <!-- Album -->
+    <string name="detail_disc">Disco %1$d</string>
+    <string name="detail_album_empty_title">Nessun brano</string>
+    <string name="detail_album_empty_message">Questo album non contiene brani.</string>
+
+    <!-- Artist -->
+    <string name="detail_artist_albums">Album</string>
+    <string name="detail_artist_empty_title">Nessun album</string>
+    <string name="detail_artist_empty_message">In questa libreria non ci sono album di questo artista.</string>
+
+    <!-- Playlist -->
+    <string name="detail_playlist_owner">Playlist di %1$s</string>
+    <string name="detail_playlist_empty_title">Playlist vuota</string>
+    <string name="detail_playlist_empty_message">Questa playlist non contiene ancora brani.</string>
+    <string name="detail_description_expand">Mostra tutta la descrizione</string>
+    <string name="detail_description_collapse">Riduci la descrizione</string>
+</resources>

@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Widget picker preview: a dark rounded card with a cover, two text lines and a play button. -->
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="220dp"
+    android:height="80dp"
+    android:viewportWidth="220"
+    android:viewportHeight="80">
+    <path
+        android:fillColor="#FF16181D"
+        android:pathData="M20,0h180a20,20 0,0 1,20 20v40a20,20 0,0 1,-20 20h-180a20,20 0,0 1,-20 -20v-40a20,20 0,0 1,20 -20z" />
+    <path
+        android:fillColor="#FFE0245E"
+        android:pathData="M22,12h36a10,10 0,0 1,10 10v36a10,10 0,0 1,-10 10h-36a10,10 0,0 1,-10 -10v-36a10,10 0,0 1,10 -10z" />
+    <path
+        android:fillColor="#FFE7E8EE"
+        android:pathData="M84,26h76a4,4 0,0 1,0 8h-76a4,4 0,0 1,0 -8z" />
+    <path
+        android:fillColor="#FFA9ACB8"
+        android:pathData="M84,44h48a3,3 0,0 1,0 6h-48a3,3 0,0 1,0 -6z" />
+    <path
+        android:fillColor="#FFE7E8EE"
+        android:pathData="M182,28l16,12 -16,12z" />
+</vector>

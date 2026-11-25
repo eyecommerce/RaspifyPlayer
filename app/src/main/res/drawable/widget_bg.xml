@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Home screen widget: the dark rounded card behind the content (rounded on every API level). -->
+<shape xmlns:android="http://schemas.android.com/apk/res/android" android:shape="rectangle">
+    <solid android:color="#FF16181D" />
+    <corners android:radius="20dp" />
+</shape>

@@ -1,0 +1,71 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Internet radio: Radio screen, station editor, Home section, live badge, Android Auto group.
+     Every name is prefixed "radio_". -->
+<resources>
+    <string name="radio_title">Radio</string>
+    <string name="radio_back">Indietro</string>
+    <string name="radio_live">IN DIRETTA</string>
+    <string name="radio_edit_new_title">Nuova radio</string>
+    <string name="radio_edit_title">Modifica radio</string>
+
+    <plurals name="radio_station_count">
+        <item quantity="one">%1$d stazione</item>
+        <item quantity="other">%1$d stazioni</item>
+    </plurals>
+
+    <!-- Radio screen -->
+    <string name="radio_add">Aggiungi una radio</string>
+    <string name="radio_add_short">Aggiungi</string>
+    <string name="radio_server_stations">Stazioni del server</string>
+    <string name="radio_my_stations">Le mie radio</string>
+    <string name="radio_my_stations_empty">Non hai ancora aggiunto stazioni tue. Tocca «Aggiungi» e incolla l\'indirizzo dello stream.</string>
+    <string name="radio_empty_title">Nessuna radio</string>
+    <string name="radio_empty_message">Il server non offre stazioni radio. Puoi aggiungere le tue indicando l\'indirizzo dello stream.</string>
+    <string name="radio_edit_station">Modifica %1$s</string>
+    <string name="radio_delete_station">Elimina %1$s</string>
+
+    <!-- Station editor -->
+    <string name="radio_edit_intro">Aggiungi una stazione indicando l\'indirizzo del suo stream: un flusso diretto oppure una playlist .pls, .m3u o .m3u8.</string>
+    <string name="radio_edit_name">Nome</string>
+    <string name="radio_edit_name_placeholder">Es. Radio Deejay</string>
+    <string name="radio_edit_url">Indirizzo dello stream</string>
+    <string name="radio_edit_url_placeholder">https://…</string>
+    <string name="radio_edit_url_hint">Inizia con http:// o https://</string>
+    <string name="radio_edit_test">Prova</string>
+    <string name="radio_edit_testing">Provo a collegarmi alla radio…</string>
+    <string name="radio_edit_save">Salva</string>
+    <string name="radio_edit_save_failed">Impossibile salvare la radio. Riprova.</string>
+    <string name="radio_edit_delete_failed">Impossibile eliminare la radio. Riprova.</string>
+    <string name="radio_edit_not_found">Radio non trovata</string>
+    <string name="radio_edit_not_found_message">Questa stazione è stata eliminata.</string>
+    <string name="radio_delete">Elimina</string>
+    <string name="radio_cancel">Annulla</string>
+    <string name="radio_delete_confirm_title">Eliminare la radio?</string>
+    <string name="radio_delete_confirm_message">«%1$s» verrà tolta da «Le mie radio».</string>
+
+    <!-- Editor validation -->
+    <string name="radio_error_name_missing">Inserisci un nome</string>
+    <string name="radio_error_name_too_long">Il nome può avere al massimo %1$d caratteri</string>
+    <string name="radio_error_url_missing">Inserisci l\'indirizzo dello stream</string>
+    <string name="radio_error_url_scheme">L\'indirizzo deve iniziare con http:// o https://</string>
+    <string name="radio_error_url_invalid">L\'indirizzo non è valido</string>
+
+    <!-- "Prova" results -->
+    <string name="radio_test_works">Funziona: la radio trasmette.</string>
+    <string name="radio_test_unknown_host">Indirizzo non trovato. Controlla di averlo scritto bene e di essere connesso.</string>
+    <string name="radio_test_unreachable">La radio non risponde. Riprova più tardi o controlla la connessione.</string>
+    <string name="radio_test_tls">Connessione sicura non riuscita. Prova con l\'indirizzo http://.</string>
+    <string name="radio_test_http">La radio ha risposto con un errore (%1$d).</string>
+    <string name="radio_test_http_generic">La radio ha risposto con un errore.</string>
+    <string name="radio_test_not_audio">L\'indirizzo non è uno stream audio (forse è una pagina web).</string>
+    <string name="radio_test_empty_playlist">La playlist non contiene stream riproducibili.</string>
+    <string name="radio_test_other">Impossibile riprodurre questo stream.</string>
+
+    <!-- Settings → Radio -->
+    <string name="radio_settings_title">Radio</string>
+    <string name="radio_settings_all">Tutte le radio</string>
+    <string name="radio_settings_all_none">Nessuna stazione disponibile</string>
+    <string name="radio_settings_add_summary">Le mie radio: nome e indirizzo dello stream</string>
+    <string name="radio_settings_edit_label">Modifica</string>
+    <string name="radio_settings_footer">Le stazioni del server compaiono da sole. Le tue radio funzionano con qualsiasi sorgente, anche in Android Auto.</string>
+</resources>

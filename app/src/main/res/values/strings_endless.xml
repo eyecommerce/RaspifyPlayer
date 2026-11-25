@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Endless shuffle. Every name is prefixed "endless_". -->
+<resources>
+    <string name="endless_chip">Casuale continuo</string>
+    <string name="endless_chip_stop_description">Casuale continuo attivo. Tocca per disattivarlo, la coda resta com\'è</string>
+</resources>

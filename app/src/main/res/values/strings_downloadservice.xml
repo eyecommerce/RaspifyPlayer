@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Download engine: the download service and its notifications.
+     Every name is prefixed "downloadservice_". -->
+<resources>
+    <string name="downloadservice_channel">Download</string>
+    <!-- Name of an offline album whose songs carry no album title. -->
+    <string name="downloadservice_unknown_album">Album sconosciuto</string>
+    <!-- Text of the download notification: songs still to download (queued or running). -->
+    <plurals name="downloadservice_progress">
+        <item quantity="one">%d brano da scaricare</item>
+        <item quantity="many">%d brani da scaricare</item>
+        <item quantity="other">%d brani da scaricare</item>
+    </plurals>
+</resources>

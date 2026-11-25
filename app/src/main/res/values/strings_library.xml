@@ -1,0 +1,68 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Library tabs (Album, Artisti, Playlist). Every name is prefixed "library_". -->
+<resources>
+    <!-- Titles and top bar -->
+    <string name="library_albums_title">Album</string>
+    <string name="library_artists_title">Artisti</string>
+    <string name="library_playlists_title">Playlist</string>
+    <string name="library_search">Cerca</string>
+    <string name="library_settings">Impostazioni</string>
+    <string name="library_view_grid">Mostra come griglia</string>
+    <string name="library_view_list">Mostra come elenco</string>
+    <string name="library_filter_downloaded">Solo scaricati</string>
+
+    <!-- Album order -->
+    <string name="library_sort">Ordina album</string>
+    <string name="library_sort_by">Ordina per</string>
+    <string name="library_sort_selected">Selezionato</string>
+    <string name="library_sort_alphabetical_by_name">Titolo (A-Z)</string>
+    <string name="library_sort_alphabetical_by_artist">Artista (A-Z)</string>
+    <string name="library_sort_newest">Aggiunti di recente</string>
+    <string name="library_sort_recent">Ascoltati di recente</string>
+    <string name="library_sort_frequent">Più ascoltati</string>
+    <string name="library_sort_starred">Preferiti</string>
+    <string name="library_sort_random">Casuale</string>
+
+    <!-- Paging and refresh -->
+    <string name="library_reload">Ricarica</string>
+    <string name="library_refresh">Aggiorna</string>
+    <string name="library_load_more_failed">Impossibile caricare altri album.</string>
+    <string name="library_refresh_failed">Aggiornamento non riuscito. %1$s</string>
+
+    <!-- Empty states -->
+    <string name="library_local_empty_title">Nessuna musica sul dispositivo</string>
+    <string name="library_local_empty_message">Copia dei brani sul telefono oppure aggiungi un server Subsonic o Navidrome.</string>
+    <string name="library_add_server">Aggiungi un server</string>
+    <string name="library_albums_empty_title">Nessun album</string>
+    <string name="library_albums_empty_message">Questa sorgente non contiene ancora album.</string>
+    <string name="library_albums_starred_empty_title">Nessun album preferito</string>
+    <string name="library_albums_starred_empty_message">Tocca il cuore nella pagina di un album per ritrovarlo qui.</string>
+    <string name="library_albums_recent_empty_title">Nessun ascolto recente</string>
+    <string name="library_albums_recent_empty_message">Gli album che ascolti appariranno qui.</string>
+    <string name="library_albums_frequent_empty_title">Nessun album ascoltato spesso</string>
+    <string name="library_albums_frequent_empty_message">Gli album che ascolti di più appariranno qui.</string>
+    <string name="library_albums_unsupported_title">Elenco album non disponibile</string>
+    <string name="library_albums_unsupported_message">Questa sorgente non permette di sfogliare gli album.</string>
+    <string name="library_downloaded_empty_title">Nessun album scaricato</string>
+    <string name="library_downloaded_empty_message">Scarica album e playlist da questo server per ascoltarli anche senza connessione.</string>
+    <string name="library_downloaded_show_all">Mostra tutti gli album</string>
+    <string name="library_artists_empty_title">Nessun artista</string>
+    <string name="library_artists_empty_message">Questa sorgente non contiene ancora artisti.</string>
+    <string name="library_playlists_empty_title">Nessuna playlist</string>
+    <string name="library_playlists_empty_message_server">Le playlist create sul server appariranno qui.</string>
+    <string name="library_playlists_empty_message_local">Le playlist salvate sul dispositivo appariranno qui.</string>
+    <string name="library_playlists_unsupported_title">Playlist non disponibili</string>
+    <string name="library_playlists_unsupported_message">Questa sorgente non supporta le playlist.</string>
+
+    <!-- Counts (top bar subtitle) -->
+    <plurals name="library_artist_count">
+        <item quantity="one">%d artista</item>
+        <item quantity="many">%d artisti</item>
+        <item quantity="other">%d artisti</item>
+    </plurals>
+    <plurals name="library_playlist_count">
+        <item quantity="one">%d playlist</item>
+        <item quantity="many">%d playlist</item>
+        <item quantity="other">%d playlist</item>
+    </plurals>
+</resources>

@@ -1,0 +1,41 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Home screen. Every name is prefixed "home_". -->
+<resources>
+    <!-- Title area -->
+    <string name="home_action_search">Cerca</string>
+    <string name="home_action_settings">Impostazioni</string>
+    <string name="home_action_more">Altre opzioni</string>
+    <string name="home_menu_downloads">Download</string>
+    <string name="home_menu_customize">Personalizza Home</string>
+
+    <!-- Quick actions -->
+    <string name="home_quick_shuffle">Casuale: tutta la libreria</string>
+    <string name="home_quick_favorites">Preferiti</string>
+
+    <!-- Carousels -->
+    <string name="home_section_newest">Aggiunti di recente</string>
+    <string name="home_section_recent">Ascoltati di recente</string>
+    <string name="home_section_frequent">Più ascoltati</string>
+    <string name="home_section_random">Da scoprire</string>
+    <string name="home_section_starred">Album preferiti</string>
+    <string name="home_section_downloaded">Scaricati</string>
+    <string name="home_section_playlists">Playlist</string>
+
+    <!-- Onboarding (on-device library without permission and no server yet) -->
+    <string name="home_welcome_title">Benvenuto in Raspify</string>
+    <string name="home_welcome_message">Ascolta la tua musica dal server di casa o direttamente dal telefono, anche in auto.</string>
+    <string name="home_welcome_point_server">Server Subsonic: Navidrome, Gonic, Airsonic…</string>
+    <string name="home_welcome_point_phone">La musica salvata sul telefono</string>
+    <string name="home_welcome_point_car">Pensato per Android Auto</string>
+    <string name="home_add_server">Aggiungi server</string>
+    <string name="home_use_phone_music">Usa la musica del telefono</string>
+    <string name="home_use_phone_music_settings">Consenti l\'accesso dalle impostazioni</string>
+    <string name="home_use_server">Usa «%1$s»</string>
+
+    <!-- Empty library -->
+    <string name="home_empty_local_title">Nessun brano sul telefono</string>
+    <string name="home_empty_local_message">Su questo dispositivo non c\'è ancora musica. Copia qualche brano sul telefono oppure collega il tuo server.</string>
+    <string name="home_empty_server_title">Nessun album</string>
+    <string name="home_empty_server_message">La libreria di «%1$s» è vuota. Aggiungi della musica sul server, poi aggiorna.</string>
+    <string name="home_refresh">Aggiorna</string>
+</resources>

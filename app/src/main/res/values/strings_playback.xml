@@ -1,0 +1,61 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Android Auto tabs (root children). -->
+    <string name="playback_tab_home">Home</string>
+    <string name="playback_tab_albums">Album</string>
+    <string name="playback_tab_artists">Artisti</string>
+    <string name="playback_tab_playlists">Playlist</string>
+
+    <!-- Playable pseudo-items. -->
+    <string name="playback_action_shuffle_all">Mix casuale</string>
+    <string name="playback_action_starred">Preferiti</string>
+    <string name="playback_action_starred_subtitle">I tuoi brani preferiti</string>
+    <string name="playback_action_shuffle">Riproduci casuale</string>
+    <string name="playback_action_play">Riproduci</string>
+
+    <!-- Group titles (Home sections and search results). -->
+    <string name="playback_group_newest">Aggiunti di recente</string>
+    <string name="playback_group_recent">Ascoltati di recente</string>
+    <string name="playback_group_frequent">Più ascoltati</string>
+    <string name="playback_group_songs">Brani</string>
+    <string name="playback_group_albums">Album</string>
+    <string name="playback_group_artists">Artisti</string>
+
+    <!-- Rows opening one part of a list too long for one Android Auto screen. -->
+    <string name="playback_part_names">%1$s – %2$s</string>
+    <string name="playback_part_albums">Album %1$d–%2$d</string>
+    <string name="playback_part_artists">Artisti %1$d–%2$d</string>
+    <string name="playback_part_playlists">Playlist %1$d–%2$d</string>
+    <string name="playback_part_songs">Brani %1$d–%2$d</string>
+
+    <!-- Informational placeholders shown instead of an empty or broken screen. -->
+    <string name="playback_empty_albums">Nessun album</string>
+    <string name="playback_empty_artists">Nessun artista</string>
+    <string name="playback_empty_playlists">Nessuna playlist</string>
+    <string name="playback_empty_songs">Nessun brano</string>
+    <string name="playback_empty_stations">Nessuna radio</string>
+    <string name="playback_empty_downloads">Nessun brano scaricato</string>
+    <string name="playback_empty_hint">Non c\'è ancora niente qui</string>
+    <string name="playback_search_empty">Nessun risultato per “%1$s”</string>
+
+    <!-- Errors (placeholders in Android Auto and messages for play requests). -->
+    <string name="playback_error_unreachable">Server non raggiungibile</string>
+    <string name="playback_error_unreachable_detail">Controlla la connessione e riprova</string>
+    <string name="playback_error_auth">Accesso al server non riuscito</string>
+    <string name="playback_error_auth_detail">Controlla utente e password in Raspify sul telefono</string>
+    <string name="playback_error_permission">Apri Raspify sul telefono e consenti l\'accesso alla musica</string>
+    <string name="playback_error_no_source">Nessuna sorgente configurata: apri Raspify sul telefono</string>
+    <string name="playback_error_not_found">Contenuto non trovato</string>
+    <string name="playback_error_server">Errore del server</string>
+    <string name="playback_error_generic">Si è verificato un errore</string>
+    <string name="playback_error_nothing_to_play">Niente da riprodurre</string>
+    <string name="playback_error_no_starred">Nessun brano tra i preferiti</string>
+    <string name="playback_error_no_results">Nessun risultato per “%1$s”</string>
+    <string name="playback_error_no_queue">Nessuna coda da riprendere</string>
+    <string name="playback_error_star_failed">Impossibile aggiornare i preferiti</string>
+
+    <!-- Notification and media buttons. -->
+    <string name="playback_star">Aggiungi ai preferiti</string>
+    <string name="playback_unstar">Rimuovi dai preferiti</string>
+    <string name="playback_notification_channel">Riproduzione</string>
+</resources>

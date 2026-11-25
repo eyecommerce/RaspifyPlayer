@@ -1,0 +1,94 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Downloads UI: ui/downloads, the download actions and indicators, Settings → "Download e offline".
+     Every name is prefixed "downloads_". -->
+<resources>
+    <string name="downloads_title">Download</string>
+    <string name="downloads_back">Indietro</string>
+
+    <!-- Song indicator -->
+    <string name="downloads_indicator_done">Scaricato</string>
+    <string name="downloads_indicator_active">Download in corso</string>
+
+    <!-- Song menu -->
+    <string name="downloads_menu_download">Scarica</string>
+    <string name="downloads_menu_remove">Rimuovi download</string>
+    <string name="downloads_menu_cancel">Annulla download</string>
+
+    <!-- Album / playlist header action -->
+    <string name="downloads_action_download">Scarica</string>
+    <string name="downloads_action_download_rest">Scarica i brani mancanti (%1$d di %2$d già scaricati)</string>
+    <string name="downloads_action_progress">Download in corso: %1$d di %2$d brani. Tocca per interrompere</string>
+    <string name="downloads_action_remove">Scaricato. Tocca per rimuovere i download</string>
+
+    <!-- Confirmations -->
+    <string name="downloads_remove_list_title">Rimuovere i download?</string>
+    <plurals name="downloads_remove_list_message">
+        <item quantity="one">Il brano scaricato verrà eliminato dal dispositivo. Potrai scaricarlo di nuovo quando vuoi.</item>
+        <item quantity="other">I %1$d brani scaricati verranno eliminati dal dispositivo. Potrai scaricarli di nuovo quando vuoi.</item>
+    </plurals>
+    <string name="downloads_cancel_title">Interrompere il download?</string>
+    <string name="downloads_cancel_message">I brani non ancora scaricati vengono tolti dalla coda. Quelli già scaricati restano.</string>
+    <string name="downloads_confirm_remove">Rimuovi</string>
+    <string name="downloads_confirm_stop">Interrompi</string>
+    <string name="downloads_dismiss">Annulla</string>
+    <string name="downloads_dismiss_continue">Continua</string>
+
+    <!-- Snackbars -->
+    <string name="downloads_snack_song_started">Download di «%1$s» avviato</string>
+    <plurals name="downloads_snack_list_started">
+        <item quantity="one">Download di 1 brano avviato</item>
+        <item quantity="other">Download di %1$d brani avviato</item>
+    </plurals>
+    <string name="downloads_snack_waiting_wifi">Il download partirà appena sarai connesso al Wi-Fi</string>
+    <string name="downloads_snack_waiting_network">Il download partirà appena tornerà la connessione</string>
+    <string name="downloads_snack_waiting_internet">Il download partirà appena la rete sarà collegata a Internet</string>
+    <string name="downloads_wait_internet">In attesa di una connessione a Internet verificata: la rete attuale non risulta collegata a Internet. I download partiranno da soli.</string>
+    <string name="downloads_wait_wifi">In attesa del Wi-Fi: è attivo «Scarica solo con Wi-Fi».</string>
+    <string name="downloads_wait_network">In attesa di una connessione di rete.</string>
+    <string name="downloads_snack_song_removed">Download di «%1$s» rimosso</string>
+    <string name="downloads_snack_removed">Download rimossi</string>
+    <string name="downloads_snack_stopped">Download interrotto</string>
+    <string name="downloads_snack_all_removed">Tutti i download sono stati rimossi</string>
+    <string name="downloads_snack_cache_cleared">Cache svuotata</string>
+
+    <!-- Downloads screen -->
+    <string name="downloads_remove_all">Rimuovi tutti</string>
+    <string name="downloads_remove_all_title">Rimuovere tutti i download?</string>
+    <string name="downloads_remove_all_message">Tutti i brani scaricati verranno eliminati da questo dispositivo e non saranno più disponibili senza connessione.</string>
+    <string name="downloads_empty_title">Nessun download</string>
+    <string name="downloads_empty_message">Scarica album, playlist o singoli brani dal menu ⋮ per ascoltarli anche senza connessione, per esempio in auto.</string>
+    <string name="downloads_section_active">In corso</string>
+    <string name="downloads_section_failed">Non riusciti</string>
+    <string name="downloads_section_completed">Scaricati</string>
+    <plurals name="downloads_summary_songs">
+        <item quantity="one">1 brano scaricato</item>
+        <item quantity="other">%1$d brani scaricati</item>
+    </plurals>
+    <string name="downloads_summary_space">%1$s occupati su questo dispositivo</string>
+    <string name="downloads_state_queued">In coda</string>
+    <string name="downloads_state_progress">Download… %1$d%%</string>
+    <string name="downloads_state_progress_bytes">Download… %1$s</string>
+    <string name="downloads_state_starting">Download…</string>
+    <string name="downloads_state_failed">Download non riuscito</string>
+    <string name="downloads_retry">Riprova il download di %1$s</string>
+    <string name="downloads_remove_one">Rimuovi il download di %1$s</string>
+    <string name="downloads_cancel_one">Annulla il download di %1$s</string>
+
+    <!-- Settings → "Download e offline" -->
+    <string name="downloads_settings_section">Download e offline</string>
+    <string name="downloads_settings_footer">I brani scaricati si ascoltano senza connessione, anche in Android Auto. La cache di ascolto conserva i brani ascoltati di recente, utili in galleria o dove il segnale manca.</string>
+    <string name="downloads_settings_wifi_only">Scarica solo con Wi-Fi</string>
+    <string name="downloads_settings_wifi_only_summary">Non usare la rete dati mobile per i download. I download partono solo su una rete con accesso a Internet.</string>
+    <string name="downloads_settings_quality">Qualità download</string>
+    <string name="downloads_settings_cache_size">Cache di ascolto</string>
+    <string name="downloads_settings_cache_size_message">Spazio massimo per i brani ascoltati di recente. Quando è pieno, i brani meno recenti vengono eliminati.</string>
+    <string name="downloads_settings_usage">Spazio usato</string>
+    <string name="downloads_settings_usage_value">Download: %1$s • Cache: %2$s</string>
+    <string name="downloads_settings_manage">Gestisci download</string>
+    <string name="downloads_settings_manage_empty">Nessun brano scaricato</string>
+    <string name="downloads_settings_clear_cache">Svuota cache</string>
+    <string name="downloads_settings_clear_cache_summary">Elimina i brani ascoltati di recente salvati sul dispositivo (i download restano)</string>
+    <string name="downloads_settings_remove_all">Rimuovi tutti i download</string>
+    <string name="downloads_settings_remove_all_summary">Libera lo spazio occupato dai brani scaricati</string>
+    <string name="downloads_cancel">Annulla</string>
+</resources>

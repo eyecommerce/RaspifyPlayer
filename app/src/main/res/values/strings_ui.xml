@@ -1,0 +1,67 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- UI foundation: theme, shared components and app shell. Every name is prefixed "ui_". -->
+<resources>
+    <!-- Bottom navigation -->
+    <string name="ui_tab_home">Home</string>
+    <string name="ui_tab_albums">Album</string>
+    <string name="ui_tab_artists">Artisti</string>
+    <string name="ui_tab_playlists">Playlist</string>
+
+    <!-- Sections and headers -->
+    <string name="ui_show_all">Mostra tutto</string>
+    <string name="ui_play">Riproduci</string>
+    <string name="ui_shuffle">Casuale</string>
+    <string name="ui_favorite_add">Aggiungi ai preferiti</string>
+    <string name="ui_favorite_remove">Rimuovi dai preferiti</string>
+    <string name="ui_unknown_artist">Artista sconosciuto</string>
+    <string name="ui_now_playing_indicator">In riproduzione</string>
+    <string name="ui_paused_indicator">In pausa</string>
+
+    <!-- Song overflow menu -->
+    <string name="ui_more_options">Altre opzioni</string>
+    <string name="ui_menu_play_next">Riproduci dopo</string>
+    <string name="ui_menu_add_to_queue">Aggiungi alla coda</string>
+    <string name="ui_menu_go_to_album">Vai all\'album</string>
+    <string name="ui_menu_go_to_artist">Vai all\'artista</string>
+    <string name="ui_snack_play_next">«%1$s» verrà riprodotto dopo</string>
+    <string name="ui_snack_added_to_queue">«%1$s» aggiunto alla coda</string>
+
+    <!-- States -->
+    <string name="ui_loading">Caricamento…</string>
+    <string name="ui_retry">Riprova</string>
+    <string name="ui_error_title">Qualcosa è andato storto</string>
+    <string name="ui_error_generic">Si è verificato un errore imprevisto. Riprova.</string>
+    <string name="ui_error_network">Impossibile raggiungere il server. Controlla la connessione.</string>
+    <string name="ui_error_auth">Accesso negato: controlla nome utente e password.</string>
+    <string name="ui_error_not_found">Contenuto non trovato.</string>
+    <string name="ui_error_permission">Serve il permesso per leggere la musica salvata sul dispositivo.</string>
+    <string name="ui_error_server">Il server ha risposto con un errore.</string>
+    <string name="ui_error_parse">Risposta del server non valida.</string>
+
+    <!-- Source switcher -->
+    <string name="ui_source_switcher_description">Sorgente attiva: %1$s. Tocca per cambiare</string>
+    <string name="ui_source_selected">Selezionata</string>
+    <string name="ui_source_manage">Gestisci sorgenti</string>
+
+    <!-- Audio permission -->
+    <string name="ui_permission_title">Accesso alla musica</string>
+    <string name="ui_permission_message">Per mostrare i brani salvati su questo dispositivo, Raspify ha bisogno del permesso di leggere i file audio.</string>
+    <string name="ui_permission_grant">Consenti accesso</string>
+    <string name="ui_permission_open_settings">Apri impostazioni</string>
+
+    <!-- Durations and counts -->
+    <string name="ui_duration_hours_minutes">%1$d h %2$d min</string>
+    <string name="ui_duration_hours">%1$d h</string>
+    <string name="ui_duration_minutes">%1$d min</string>
+    <string name="ui_duration_less_than_minute">&lt; 1 min</string>
+    <plurals name="ui_song_count">
+        <item quantity="one">%d brano</item>
+        <item quantity="many">%d brani</item>
+        <item quantity="other">%d brani</item>
+    </plurals>
+    <plurals name="ui_album_count">
+        <item quantity="one">%d album</item>
+        <item quantity="many">%d album</item>
+        <item quantity="other">%d album</item>
+    </plurals>
+</resources>

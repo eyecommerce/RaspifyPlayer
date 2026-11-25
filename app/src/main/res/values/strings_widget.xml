@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Home screen widget. Every name is prefixed "widget_". -->
+<resources>
+    <string name="widget_description">Copertina, titolo e comandi del brano in riproduzione</string>
+    <string name="widget_open_app">Apri Raspify</string>
+    <string name="widget_resume_hint">Tocca play per riprendere</string>
+    <string name="widget_cover">Copertina</string>
+    <string name="widget_play">Riproduci</string>
+    <string name="widget_pause">Pausa</string>
+    <string name="widget_next">Brano successivo</string>
+    <string name="widget_previous">Brano precedente</string>
+</resources>

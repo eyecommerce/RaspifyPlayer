@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Search screen. Every name is prefixed "search_". -->
+<resources>
+    <!-- Search field -->
+    <string name="search_placeholder">Cerca brani, album e artisti</string>
+    <string name="search_back">Indietro</string>
+    <string name="search_clear">Cancella ricerca</string>
+
+    <!-- States -->
+    <string name="search_idle_title">Cerca nella tua musica</string>
+    <string name="search_idle_message">Trova artisti, album e brani in «%1$s».</string>
+    <string name="search_min_chars">Scrivi almeno %1$d caratteri per iniziare la ricerca.</string>
+    <string name="search_no_results_title">Nessun risultato</string>
+    <string name="search_no_results_message">Nessun risultato per «%1$s». Prova con un\'altra parola.</string>
+
+    <!-- Result groups -->
+    <string name="search_section_artists">Artisti</string>
+    <string name="search_section_albums">Album</string>
+    <string name="search_section_songs">Brani</string>
+</resources>

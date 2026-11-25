@@ -1,0 +1,45 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Player UI: mini player, Now Playing, seek bar and queue sheet. Every name is prefixed "player_". -->
+<resources>
+    <!-- Mini player -->
+    <string name="player_open_now_playing">Apri il lettore</string>
+
+    <!-- Now Playing -->
+    <string name="player_now_playing">In riproduzione</string>
+    <string name="player_collapse">Riduci</string>
+    <string name="player_show_queue">Coda di riproduzione</string>
+    <string name="player_open_album">Apri l\'album</string>
+    <string name="player_open_artist">Apri l\'artista</string>
+    <string name="player_unknown_title">Brano sconosciuto</string>
+    <string name="player_nothing_playing">Nessun brano in riproduzione</string>
+    <string name="player_nothing_playing_message">Scegli un album, una playlist o un brano per iniziare ad ascoltare.</string>
+
+    <!-- Playback controls -->
+    <string name="player_play">Riproduci</string>
+    <string name="player_pause">Pausa</string>
+    <string name="player_previous">Brano precedente</string>
+    <string name="player_next">Brano successivo</string>
+    <string name="player_shuffle">Riproduzione casuale</string>
+    <string name="player_repeat_off">Ripetizione disattivata</string>
+    <string name="player_repeat_all">Ripeti tutta la coda</string>
+    <string name="player_repeat_one">Ripeti il brano corrente</string>
+
+    <!-- Seek bar -->
+    <string name="player_seek">Posizione nel brano</string>
+    <string name="player_seek_state">%1$s di %2$s</string>
+    <string name="player_time_remaining">−%1$s</string>
+    <string name="player_time_unknown">--:--</string>
+
+    <!-- Queue sheet -->
+    <string name="player_queue_title">Coda</string>
+    <string name="player_queue_clear">Svuota</string>
+    <string name="player_queue_clear_title">Svuotare la coda?</string>
+    <string name="player_queue_clear_message">La riproduzione si interrompe e tutti i brani vengono rimossi dalla coda.</string>
+    <string name="player_queue_cancel">Annulla</string>
+    <string name="player_queue_shuffle_hint">Con la riproduzione casuale attiva non puoi riordinare la coda.</string>
+    <string name="player_queue_empty">La coda è vuota</string>
+    <string name="player_queue_current">In riproduzione</string>
+    <string name="player_queue_remove">Rimuovi dalla coda</string>
+    <string name="player_queue_move_up">Sposta in alto</string>
+    <string name="player_queue_move_down">Sposta in basso</string>
+</resources>
